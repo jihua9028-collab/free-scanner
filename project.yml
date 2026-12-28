@@ -1,0 +1,23 @@
+name: FreeScanner
+options:
+  bundleIdPrefix: com.qing
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  FreeScanner:
+    type: application
+    platform: iOS
+    sources:
+      - FreeScanner
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.qing.freescanner
+        PRODUCT_NAME: FreeScanner
+        MARKETING_VERSION: "1.0.0"
+        CURRENT_PROJECT_VERSION: "1"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        SWIFT_VERSION: "5.0"
+        INFOPLIST_FILE: FreeScanner/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        ENABLE_PREVIEWS: NO
